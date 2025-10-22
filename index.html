@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎶 Cute Music Box: Search & Play 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🎧 My Cozy Music List 💖</h1>
+        <p>Search MusicBrainz or discover some featured tunes!</p>
+    </header>
+
+    <main class="music-container">
+        <div class="search-box">
+            <input type="text" id="song-search" placeholder="Enter Song Title or Artist..." aria-label="Song search input">
+            <button class="add-new-button" id="search-button">🔍 Search MusicBrainz</button>
+        </div>
+
+        <div id="results-container" class="results-container">
+            <p style="text-align: center; color: #888; font-style: italic;">Search results will appear here!</p>
+        </div>
+        
+        <hr>
+
+        <h2 style="color: var(--primary-color);">✨ Featured Cozy Tunes</h2>
+        
+        <div class="music-card static-card">
+            <div class="album-art">
+                <span class="emoji-placeholder">☕</span>
+            </div>
+            <div class="track-info">
+                <p class="track-title">Rainy Day Lo-Fi</p>
+                <p class="artist-name">The Coffee Break Crew</p>
+            </div>
+            <div class="card-actions">
+                <button class="action-button play-button">▶️ Play</button>
+                <button class="action-button add-song-button">➕ Add</button>
+            </div>
+        </div>
+        
+        <div class="music-card static-card">
+            <div class="album-art">
+                <span class="emoji-placeholder">⭐</span>
+            </div>
+            <div class="track-info">
+                <p class="track-title">Midnight Garden Hum</p>
+                <p class="artist-name">Luna Dreams</p>
+            </div>
+            <div class="card-actions">
+                <button class="action-button play-button">▶️ Play</button>
+                <button class="action-button add-song-button">➕ Add</button>
+            </div>
+        </div>
+        
+    </main>
+
+    <footer class="mini-player">
+        <p>Current Action: **Ready to Search**</p>
+        <div class="controls">
+            <button>ℹ️ Help</button>
+            <button>💾 Save List</button>
+        </div>
+    </footer>
+    
+    <script src="app.js"></script>
+    
+</body>
+</html>
